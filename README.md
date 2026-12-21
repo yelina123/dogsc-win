@@ -1,5 +1,7 @@
 # DogSC for Windows
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 macOS 原生录屏与轻量编辑工具 [DogSC](https://github.com/laogou717/dogsc) 的 Windows 移植版。
 
 录制、剪辑、运镜，到导出成片。
